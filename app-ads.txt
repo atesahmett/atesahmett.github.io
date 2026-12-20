@@ -1,3 +1,1 @@
-# app-ads.txt - Collab 06
-# AdMob hesabı açılınca aşağıdaki satır yayıncı kimliğiyle eklenecek:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-7657732996602357, DIRECT, f08c47fec0942fa0
